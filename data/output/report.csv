@@ -1,0 +1,12 @@
+id,severity,file,key or segment,source excerpt,target excerpt,message
+DEV-0001,info,01_exact_duplicates_en-es.tmx,1002,<seg>Click Save to apply your changes.</seg>,<seg>Haga clic en Guardar para aplicar los cambios.</seg>,Exact duplicate segment found (matches tuid=1001 in 01_exact_duplicates_en-es.tmx)
+DEV-0002,info,01_exact_duplicates_en-es.tmx,1004,<seg>Invalid username or password.</seg>,<seg>Nombre de usuario o contraseña no válidos.</seg>,Exact duplicate segment found (matches tuid=1003 in 01_exact_duplicates_en-es.tmx)
+DEV-0004,high,02_conflicting_targets_en-de.tmx,2002,<seg>Settings</seg>,<seg>Konfiguration</seg>,Identical normalized source mapped to multiple target variants
+DEV-0005,high,02_conflicting_targets_en-de.tmx,2004,<seg>Delete permanently</seg>,<seg>Endgültig entfernen</seg>,Identical normalized source mapped to multiple target variants
+DEV-0006,warning,03_edge_cases_tags_whitespace_en-fr.tmx,3002,<seg>Cancel</seg>,<seg>Annuler</seg>,"Normalized source variant differs in case, whitespace, inline tags, or locale"
+DEV-0007,warning,03_edge_cases_tags_whitespace_en-fr.tmx,3004,<seg>Upload complete. </seg>,<seg>Téléversement terminé.</seg>,"Normalized source variant differs in case, whitespace, inline tags, or locale"
+DEV-0003,info,04_master_dirty_tm_en-ja.tmx,4002,<seg>Welcome back!</seg>,<seg>おかえりなさい！</seg>,Exact duplicate segment found (matches tuid=4001 in 04_master_dirty_tm_en-ja.tmx)
+DEV-0008,high,04_master_dirty_tm_en-ja.tmx,4004,<seg>Welcome back!  </seg>,<seg>おかえりなさい！</seg>,Identical normalized source mapped to multiple target variants
+DEV-0009,warning,04_master_dirty_tm_en-ja.tmx,4004,<seg>Welcome back!  </seg>,<seg>おかえりなさい！</seg>,"Normalized source variant differs in case, whitespace, inline tags, or locale"
+DEV-0010,warning,04_master_dirty_tm_en-ja.tmx,4004,<seg>Welcome back!  </seg>,<seg>おかえりなさい！</seg>,"Normalized source variant differs in case, whitespace, inline tags, or locale"
+DEV-0011,warning,04_master_dirty_tm_en-ja.tmx,4004,<seg>Welcome back!  </seg>,<seg>おかえりなさい！</seg>,"Normalized source variant differs in case, whitespace, inline tags, or locale"

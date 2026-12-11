@@ -1,0 +1,47 @@
+[
+  {
+    "id": "DEV-0001",
+    "severity": "info",
+    "file": "04_master_dirty_tm_en-ja.tmx",
+    "key or segment": "4002",
+    "source excerpt": "<seg>Welcome back!</seg>",
+    "target excerpt": "<seg>おかえりなさい！</seg>",
+    "message": "Exact duplicate segment found (matches tuid=4001 in 04_master_dirty_tm_en-ja.tmx)"
+  },
+  {
+    "id": "DEV-0002",
+    "severity": "high",
+    "file": "04_master_dirty_tm_en-ja.tmx",
+    "key or segment": "4004",
+    "source excerpt": "<seg>Welcome back!  </seg>",
+    "target excerpt": "<seg>おかえりなさい！</seg>",
+    "message": "Identical normalized source mapped to multiple target variants"
+  },
+  {
+    "id": "DEV-0003",
+    "severity": "warning",
+    "file": "04_master_dirty_tm_en-ja.tmx",
+    "key or segment": "4004",
+    "source excerpt": "<seg>Welcome back!  </seg>",
+    "target excerpt": "<seg>おかえりなさい！</seg>",
+    "message": "Normalized source variant differs in case, whitespace, inline tags, or locale"
+  },
+  {
+    "id": "DEV-0004",
+    "severity": "warning",
+    "file": "04_master_dirty_tm_en-ja.tmx",
+    "key or segment": "4004",
+    "source excerpt": "<seg>Welcome back!  </seg>",
+    "target excerpt": "<seg>おかえりなさい！</seg>",
+    "message": "Normalized source variant differs in case, whitespace, inline tags, or locale"
+  },
+  {
+    "id": "DEV-0005",
+    "severity": "warning",
+    "file": "04_master_dirty_tm_en-ja.tmx",
+    "key or segment": "4004",
+    "source excerpt": "<seg>Welcome back!  </seg>",
+    "target excerpt": "<seg>おかえりなさい！</seg>",
+    "message": "Normalized source variant differs in case, whitespace, inline tags, or locale"
+  }
+]

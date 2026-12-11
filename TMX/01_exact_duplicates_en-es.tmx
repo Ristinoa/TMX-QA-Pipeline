@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tmx version="1.4">
+  <header creationtool="LocEngSampleGen" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en-US" srclang="en-US" o-tmf="MemoQTM"/>
+  <body>
+    <tu tuid="1001" creationdate="20260110T090000Z" creationid="TranslatorA">
+      <tuv xml:lang="en-US"><seg>Click Save to apply your changes.</seg></tuv>
+      <tuv xml:lang="es-ES"><seg>Haga clic en Guardar para aplicar los cambios.</seg></tuv>
+    </tu>
+    <tu tuid="1002" creationdate="20260115T143000Z" creationid="TranslatorB">
+      <tuv xml:lang="en-US"><seg>Click Save to apply your changes.</seg></tuv>
+      <tuv xml:lang="es-ES"><seg>Haga clic en Guardar para aplicar los cambios.</seg></tuv>
+    </tu>
+    <tu tuid="1003" creationdate="20260201T112000Z" creationid="TranslatorA">
+      <tuv xml:lang="en-US"><seg>Invalid username or password.</seg></tuv>
+      <tuv xml:lang="es-ES"><seg>Nombre de usuario o contraseña no válidos.</seg></tuv>
+    </tu>
+    <tu tuid="1004" creationdate="20260205T164500Z" creationid="TranslatorC">
+      <tuv xml:lang="en-US"><seg>Invalid username or password.</seg></tuv>
+      <tuv xml:lang="es-ES"><seg>Nombre de usuario o contraseña no válidos.</seg></tuv>
+    </tu>
+    <tu tuid="1005" creationdate="20260210T081500Z" creationid="TranslatorA">
+      <tuv xml:lang="en-US"><seg>Session timed out. Please log in again.</seg></tuv>
+      <tuv xml:lang="es-ES"><seg>La sesión ha caducado. Inicie sesión de nuevo.</seg></tuv>
+    </tu>
+  </body>
+</tmx>

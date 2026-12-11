@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tmx version="1.4">
+  <header creationtool="LocEngSampleGen" creationtoolversion="1.0" datatype="PlainText" segtype="sentence" adminlang="en-US" srclang="en-US" o-tmf="Generic"/>
+  <body>
+    <tu tuid="4001" creationdate="20250501T100000Z" creationid="LegacyImport">
+      <tuv xml:lang="en-US"><seg>Welcome back!</seg></tuv>
+      <tuv xml:lang="ja-JP"><seg>おかえりなさい！</seg></tuv>
+    </tu>
+    <!-- Exact duplicate -->
+    <tu tuid="4002" creationdate="20260101T100000Z" creationid="SystemSync">
+      <tuv xml:lang="en-US"><seg>Welcome back!</seg></tuv>
+      <tuv xml:lang="ja-JP"><seg>おかえりなさい！</seg></tuv>
+    </tu>
+    <!-- Conflicting target -->
+    <tu tuid="4003" creationdate="20260215T120000Z" creationid="SeniorLinguist">
+      <tuv xml:lang="en-US"><seg>Welcome back!</seg></tuv>
+      <tuv xml:lang="ja-JP"><seg>再度ようこそ！</seg></tuv>
+    </tu>
+    <!-- Whitespace + punctuation variation -->
+    <tu tuid="4004" creationdate="20260220T120000Z" creationid="MT_Engine">
+      <tuv xml:lang="en-US"><seg>Welcome back!  </seg></tuv>
+      <tuv xml:lang="ja-JP"><seg>おかえりなさい！</seg></tuv>
+    </tu>
+    <!-- Unique clean entry -->
+    <tu tuid="4005" creationdate="20260310T090000Z" creationid="SeniorLinguist">
+      <tuv xml:lang="en-US"><seg>Two-factor authentication is enabled.</seg></tuv>
+      <tuv xml:lang="ja-JP"><seg>2要素認証が有効になっています。</seg></tuv>
+    </tu>
+  </body>
+</tmx>
